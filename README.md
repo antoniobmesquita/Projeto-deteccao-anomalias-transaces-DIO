@@ -80,9 +80,6 @@ O **XGBoost** apresentou o melhor desempenho geral entre os modelos testados.
 - Treinar o XGBoost final com os melhores hiperparâmetros encontrados no `GridSearchCV`
 - Testar validação cruzada estratificada e outros modelos (LightGBM, por exemplo)
 
-## 📄 Licença
-
-Defina aqui a licença do seu projeto (ex.: MIT).
 
 ## 👤 Autor
 
